@@ -1,0 +1,8 @@
+﻿Metric,Value,Comments
+Total Test Cases,8,All CRUD operations covered
+Passed,8,100% Pass Rate
+Failed,0,No failures
+Test Coverage,100%,Line coverage from Jest
+Endpoints Tested,5,Users + Posts
+Operations Covered,"GET, POST, PUT, DELETE",Complete CRUD
+Test Design Techniques,Equivalence Partitioning Boundary Value Analysis Data-Driven Testing,Applied in tests

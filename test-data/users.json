@@ -1,0 +1,22 @@
+[
+  {
+    "name": "John Doe",
+    "username": "johndoe",
+    "email": "john.doe@example.com",
+    "address": {
+      "street": "123 Main St",
+      "city": "New York"
+    },
+    "phone": "123-456-7890"
+  },
+  {
+    "name": "Jane Smith",
+    "username": "janesmith",
+    "email": "jane.smith@example.com",
+    "address": {
+      "street": "456 Oak Ave",
+      "city": "Los Angeles"
+    },
+    "phone": "098-765-4321"
+  }
+]
