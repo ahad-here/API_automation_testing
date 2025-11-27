@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Performance User 1",
+    "username": "perfuser1",
+    "email": "perf1@example.com"
+  },
+  {
+    "name": "Performance User 2", 
+    "username": "perfuser2",
+    "email": "perf2@example.com"
+  }
+]
